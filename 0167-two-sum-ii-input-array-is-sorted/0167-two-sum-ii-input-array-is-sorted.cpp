@@ -5,24 +5,22 @@ public:
         int n = numbers.size();
 
         for(int i = 0; i < n; i++){
-            
-            int required = target - numbers[i];
+            int req = target - numbers[i];
 
-            int left = i + 1;
-            int right = n - 1;
+            int l = i + 1;
+            int r = n - 1;
 
-            while(left <= right){
+            while(l <= r){
+                int mid = l + (r - l) / 2;
 
-                int mid = left + (right - left) / 2;
-
-                if(numbers[mid] == required){
+                if(numbers[mid] == req){
                     return {i + 1 , mid + 1};
                 }
-                else if(numbers[mid] < required){
-                    left = mid + 1;
+                else if(numbers[mid] < req){
+                    l = mid + 1;
                 }
                 else{
-                    right = mid - 1;
+                    r = mid - 1;
                 }
             }
         }
