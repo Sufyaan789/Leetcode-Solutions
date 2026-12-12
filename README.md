@@ -16,6 +16,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/Sufyaan789/Leetcode-Solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/Sufyaan789/Leetcode-Solutions/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/Sufyaan789/Leetcode-Solutions/tree/master/0036-valid-sudoku) |
+| [0040-combination-sum-ii](https://github.com/Sufyaan789/Leetcode-Solutions/tree/master/0040-combination-sum-ii) |
 | [0042-trapping-rain-water](https://github.com/Sufyaan789/Leetcode-Solutions/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/Sufyaan789/Leetcode-Solutions/tree/master/0045-jump-game-ii) |
 | [0048-rotate-image](https://github.com/Sufyaan789/Leetcode-Solutions/tree/master/0048-rotate-image) |
@@ -558,6 +559,7 @@
 ## Backtracking
 |  |
 | ------- |
+| [0040-combination-sum-ii](https://github.com/Sufyaan789/Leetcode-Solutions/tree/master/0040-combination-sum-ii) |
 | [0077-combinations](https://github.com/Sufyaan789/Leetcode-Solutions/tree/master/0077-combinations) |
 | [0301-remove-invalid-parentheses](https://github.com/Sufyaan789/Leetcode-Solutions/tree/master/0301-remove-invalid-parentheses) |
 | [0494-target-sum](https://github.com/Sufyaan789/Leetcode-Solutions/tree/master/0494-target-sum) |
