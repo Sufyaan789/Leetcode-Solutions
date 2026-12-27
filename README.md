@@ -218,6 +218,7 @@
 | [2390-removing-stars-from-a-string](https://github.com/Sufyaan789/Leetcode-Solutions/tree/master/2390-removing-stars-from-a-string) |
 | [3557-find-maximum-number-of-non-intersecting-substrings](https://github.com/Sufyaan789/Leetcode-Solutions/tree/master/3557-find-maximum-number-of-non-intersecting-substrings) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Sufyaan789/Leetcode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Sufyaan789/Leetcode-Solutions/tree/master/3894-traffic-signal-color) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Sufyaan789/Leetcode-Solutions/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/Sufyaan789/Leetcode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Divide and Conquer
@@ -551,6 +552,7 @@
 | [3360-stone-removal-game](https://github.com/Sufyaan789/Leetcode-Solutions/tree/master/3360-stone-removal-game) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Sufyaan789/Leetcode-Solutions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Sufyaan789/Leetcode-Solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3894-traffic-signal-color](https://github.com/Sufyaan789/Leetcode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Combinatorics
 |  |
 | ------- |
@@ -657,6 +659,7 @@
 | [1929-concatenation-of-array](https://github.com/Sufyaan789/Leetcode-Solutions/tree/master/1929-concatenation-of-array) |
 | [2390-removing-stars-from-a-string](https://github.com/Sufyaan789/Leetcode-Solutions/tree/master/2390-removing-stars-from-a-string) |
 | [3360-stone-removal-game](https://github.com/Sufyaan789/Leetcode-Solutions/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/Sufyaan789/Leetcode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
