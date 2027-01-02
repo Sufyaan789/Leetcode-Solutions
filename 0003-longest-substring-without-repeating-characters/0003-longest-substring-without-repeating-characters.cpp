@@ -9,6 +9,7 @@ public:
 
         while(r < n){
             
+            // the character is already present inside our window so we move the left to the position of character + 1
             if(lastSeen[s[r]] >= l){
                 l = lastSeen[s[r]] + 1;
             }
@@ -16,6 +17,7 @@ public:
             int len = r - l + 1;
             ans = max(ans , len);
             
+            //mark the latest position of r in lastSeen array 
             lastSeen[s[r]] = r;
             r++;
         }
